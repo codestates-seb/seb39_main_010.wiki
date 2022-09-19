@@ -14,7 +14,7 @@ Motiv
 <ul>
 <li><a href="https://github.com/codestates-seb/seb39_main_010/wiki/%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85">사이트 기능 설명</a></li>
  <li><a href="https://github.com/codestates-seb/seb39_main_010/wiki/Skills">Skills</a></li>
- <li><a href="https://docs.google.com/spreadsheets/d/1TdpgEi240Ek59MtxKDuefRaXQRIwfGUnPfQUv3eraps/edit#gid=203266223">API Documentation</a></li>
+ <li><a href="https://github.com/codestates-seb/seb39_main_010/wiki/API-Documentation">API Documentation</a></li>
  <li><a href="https://github.com/codestates-seb/seb39_main_010/wiki/ERD">ERD</a></li>
 </ul>
 
