@@ -20,16 +20,4 @@ Motiv
  <li><a href="https://github.com/codestates-seb/seb39_main_010/wiki/ERD">ERD</a></li>
 </ul>
 
-# h1
-<ul>
- <li>h2
-  <ul>
-   <li><a href="">h3</a></li>
-  </ul>
- </li>
-</ul>
-
-
-
-
 
