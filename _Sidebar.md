@@ -4,7 +4,7 @@ Motiv
 
 # Team Rules
 <ul>
-## <li>[그라운드 룰](https://github.com/codestates-seb/seb39_main_010/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)</li>
+## <li><a href="https://github.com/codestates-seb/seb39_main_010/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
 ## [깃 커밋 컨벤션](https://github.com/codestates-seb/seb39_main_010/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ## [깃 브랜치 전략](https://github.com/codestates-seb/seb39_main_010/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 ## [이슈 템플릿](https://github.com/codestates-seb/seb39_main_010/wiki/%EC%9D%B4%EC%8A%88-%ED%85%9C%ED%94%8C%EB%A6%BF)
