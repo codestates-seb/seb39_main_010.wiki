@@ -1,5 +1,3 @@
-Motiv
-
 # <a href="https://github.com/codestates-seb/seb39_main_010/wiki">Home</a>
 
 # Team Rules
