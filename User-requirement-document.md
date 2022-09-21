@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 RQ-ID | 요구사항 명 | 관련 페이지 | 기능/비기능 | 요구사항 내용 | 중요도
 -- | -- | -- | -- | -- | --
