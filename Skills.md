@@ -1,1 +1,1 @@
-Skills
+Back-end : Java, Spring Framework, AWS, Git, MySQL, Docker, Github, JPA
