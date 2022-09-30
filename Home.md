@@ -1,12 +1,10 @@
-Welcome to the seb39_main_010 wiki!
-
 # Team10 : main-project
 
 ## Weply-면접 정보 공유 사이트
 
-배포 링크
+배포 예정(http://weply.s3-website.ap-northeast-2.amazonaws.com)
 
-### 기능
+### Features
 
 - 회원가입, 로그인, 로그아웃, 회원 정보 수정(메일, 닉네임, 비밀번호 변경 등)을 할 수 있습니다.
 - 전체 게시글 목록 조회, 개별 게시글 상세 내용 조회를 할 수 있습니다.
@@ -26,4 +24,11 @@ Welcome to the seb39_main_010 wiki!
 
 ### Skills
 
-- Back-end : Spring, Spring security, Mysql, Aws
+- Back-end : Java(11), Spring Data JPA/Boot/Security(2.7.3), AWS, Git, MySQL(8.0), Github,
+
+---
+
+### Project Wiki
+
+프로젝트 팀 정보, 기획, 아키텍쳐에 대한 자세한 안내입니다.
+(https://github.com/codestates-seb/seb39_main_010/wiki)
