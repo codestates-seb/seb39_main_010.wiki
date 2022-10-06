@@ -60,12 +60,6 @@
 
 <br/>
 
-## 💡 Project Wiki
-
-> *프로젝트 팀 정보, 기획, 아키텍쳐 등 더 자세한 내용이 궁금하다면...*
-- [Wiki 바로가기](https://github.com/codestates-seb/seb39_main_010/wiki)
-
-<br/>
 
 ## 💡 팀텐(Team10) 멤버
 > *Weply와 함께한 사람들*
